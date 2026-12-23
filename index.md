@@ -1,4 +1,4 @@
-# Negócio de Explorador
+![Negócio de Explorador — aqui não ensinamos empreendedorismo](assets/img/capa-blog.svg)
 
 ## Aqui não ensinamos empreendedorismo
 
