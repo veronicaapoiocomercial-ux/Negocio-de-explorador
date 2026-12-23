@@ -1,0 +1,43 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+/* Negócio de Explorador — azul-marinho e âmbar */
+.page-header {
+  background-color: #10243e;
+  background-image: linear-gradient(120deg, #10243e, #1d3a5f);
+}
+
+.project-name,
+.project-tagline {
+  color: #ffffff;
+}
+
+.project-tagline {
+  opacity: 0.92;
+}
+
+.main-content h1,
+.main-content h2,
+.main-content h3 {
+  color: #10243e;
+}
+
+.main-content a {
+  color: #9a5b00;
+}
+
+.main-content a:hover {
+  color: #c47a00;
+  text-decoration: underline;
+}
+
+.main-content img {
+  border-radius: 12px;
+  max-width: 100%;
+}
+
+.site-footer {
+  border-top: 3px solid #e8a33d;
+}
